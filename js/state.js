@@ -671,112 +671,112 @@ export function getDerivedStats(run) {
 export const CHAPTER_ENEMIES = {
   1: {
     normal: [
-      { name: 'Пепельный Упырь', portrait: 'enemy_normal', nameEn: 'Ashen Ghoul', icon: '🧟', line: '«Тёплая кровь... давно не чуял живых!»', lineEn: '“Warm blood... it has been ages!”' },
-      { name: 'Обугленный Леший', portrait: 'enemy_leshy', nameEn: 'Charred Leshy', icon: '🌲', line: '«Ты топчешь корни сгоревшего бора!»', lineEn: '“You trample the roots of the burned wood!”' },
-      { name: 'Костяной Лучник', portrait: 'boss_warrior', nameEn: 'Bone Archer', icon: '🏹', line: '«Стрела найдёт щель в твоей броне.»', lineEn: '“My arrow will find the seam in your mail.”' }
+      { name: 'Пепельный Упырь', portrait: 'enemy_01', nameEn: 'Ashen Ghoul', icon: '🧟', line: '«Тёплая кровь... давно не чуял живых!»', lineEn: '“Warm blood... it has been ages!”' },
+      { name: 'Обугленный Леший', portrait: 'enemy_02', nameEn: 'Charred Leshy', icon: '🌲', line: '«Ты топчешь корни сгоревшего бора!»', lineEn: '“You trample the roots of the burned wood!”' },
+      { name: 'Костяной Лучник', portrait: 'enemy_03', nameEn: 'Bone Archer', icon: '🏹', line: '«Стрела найдёт щель в твоей броне.»', lineEn: '“My arrow will find the seam in your mail.”' }
     ],
     elite: [
-      { name: 'Гарь-Волколак', portrait: 'enemy_elite', nameEn: 'Cinder Volkolak', icon: '🐺', line: '«Тлеющая шкура не боится стали!»', lineEn: '“Smoldering hide fears no steel!”' },
-      { name: 'Смоляной Страж Бора', portrait: 'enemy_leshy', nameEn: 'Pitch Warden of the Wood', icon: '🔥', line: '«Этот лес принадлежит Кургану!»', lineEn: '“This forest belongs to the Kurgan!”' }
+      { name: 'Гарь-Волколак', portrait: 'enemy_04', nameEn: 'Cinder Volkolak', icon: '🐺', line: '«Тлеющая шкура не боится стали!»', lineEn: '“Smoldering hide fears no steel!”' },
+      { name: 'Смоляной Страж Бора', portrait: 'enemy_05', nameEn: 'Pitch Warden of the Wood', icon: '🔥', line: '«Этот лес принадлежит Кургану!»', lineEn: '“This forest belongs to the Kurgan!”' }
     ]
   },
   2: {
     normal: [
-      { name: 'Болотная Кикимора', portrait: 'enemy_kikimora', nameEn: 'Bog Kikimora', icon: '🌿', line: '«Хи-хи... шаг в сторону — и трясина твоя!»', lineEn: '“Hee-hee... one slip and the mire takes you!”' },
-      { name: 'Гнилостный Водяной', portrait: 'enemy_normal', nameEn: 'Rotting Vodyanoy', icon: '🫧', line: '«На дне тихо и прохладно... пойдём со мной.»', lineEn: '“It is quiet and cool below... come with me.”' },
-      { name: 'Топкий Утопленник', portrait: 'enemy_ghost', nameEn: 'Mire Drowned', icon: '💀', line: '«Вода помнит всех, кто ушёл под ил.»', lineEn: '“The water remembers all who sank beneath.”' }
+      { name: 'Болотная Кикимора', portrait: 'enemy_06', nameEn: 'Bog Kikimora', icon: '🌿', line: '«Хи-хи... шаг в сторону — и трясина твоя!»', lineEn: '“Hee-hee... one slip and the mire takes you!”' },
+      { name: 'Гнилостный Водяной', portrait: 'enemy_07', nameEn: 'Rotting Vodyanoy', icon: '🫧', line: '«На дне тихо и прохладно... пойдём со мной.»', lineEn: '“It is quiet and cool below... come with me.”' },
+      { name: 'Топкий Утопленник', portrait: 'enemy_08', nameEn: 'Mire Drowned', icon: '💀', line: '«Вода помнит всех, кто ушёл под ил.»', lineEn: '“The water remembers all who sank beneath.”' }
     ],
     elite: [
-      { name: 'Трясинный Лиходей', portrait: 'boss_2', nameEn: 'Quagmire Fiend', icon: '☠️', line: '«Твоё дыхание скоро станет зелёным дымом!»', lineEn: '“Your breath will soon turn to green fumes!”' },
-      { name: 'Чумной Болотник', portrait: 'enemy_kikimora', nameEn: 'Plague Bolotnik', icon: '🐸', line: '«Яд топей сильнее любого железа!»', lineEn: '“Bog venom is stronger than any iron!”' }
+      { name: 'Трясинный Лиходей', portrait: 'enemy_09', nameEn: 'Quagmire Fiend', icon: '☠️', line: '«Твоё дыхание скоро станет зелёным дымом!»', lineEn: '“Your breath will soon turn to green fumes!”' },
+      { name: 'Чумной Болотник', portrait: 'enemy_10', nameEn: 'Plague Bolotnik', icon: '🐸', line: '«Яд топей сильнее любого железа!»', lineEn: '“Bog venom is stronger than any iron!”' }
     ]
   },
   3: {
     normal: [
-      { name: 'Кровавый Лютоволк', portrait: 'enemy_elite', nameEn: 'Blood Direwolf', icon: '🐺', line: '«Р-р-р! Стая чует добычу!»', lineEn: '“Grrr! The pack scents its prey!”' },
-      { name: 'Скальный Оборотень', portrait: 'enemy_elite', nameEn: 'Crag Skinchanger', icon: '🦇', line: '«Под красной луной зверь всегда побеждает.»', lineEn: '“Under the red moon, the beast always wins.”' },
-      { name: 'Костяной Загонщик', portrait: 'enemy_normal', nameEn: 'Bone Houndsman', icon: '🦴', line: '«Беги, путник — охота только началась!»', lineEn: '“Run, traveler—the hunt has just begun!”' }
+      { name: 'Кровавый Лютоволк', portrait: 'enemy_11', nameEn: 'Blood Direwolf', icon: '🐺', line: '«Р-р-р! Стая чует добычу!»', lineEn: '“Grrr! The pack scents its prey!”' },
+      { name: 'Скальный Оборотень', portrait: 'enemy_12', nameEn: 'Crag Skinchanger', icon: '🦇', line: '«Под красной луной зверь всегда побеждает.»', lineEn: '“Under the red moon, the beast always wins.”' },
+      { name: 'Костяной Загонщик', portrait: 'enemy_13', nameEn: 'Bone Houndsman', icon: '🦴', line: '«Беги, путник — охота только началась!»', lineEn: '“Run, traveler—the hunt has just begun!”' }
     ],
     elite: [
-      { name: 'Багровый Вожак-Секач', portrait: 'enemy_elite', nameEn: 'Crimson Pack-Ripper', icon: '🩸', line: '«Я перегрызал щиты покрепче твоего!»', lineEn: '“I have bitten through shields sturdier than yours!”' },
-      { name: 'Жрец Волчьей Луны', portrait: 'boss_caster', nameEn: 'Wolf-Moon Priest', icon: '🌕', line: '«Кровь оврага питает наш вой!»', lineEn: '“The ravine’s blood feeds our howl!”' }
+      { name: 'Багровый Вожак-Секач', portrait: 'enemy_14', nameEn: 'Crimson Pack-Ripper', icon: '🩸', line: '«Я перегрызал щиты покрепче твоего!»', lineEn: '“I have bitten through shields sturdier than yours!”' },
+      { name: 'Жрец Волчьей Луны', portrait: 'enemy_15', nameEn: 'Wolf-Moon Priest', icon: '🌕', line: '«Кровь оврага питает наш вой!»', lineEn: '“The ravine’s blood feeds our howl!”' }
     ]
   },
   4: {
     normal: [
-      { name: 'Морозный Навник', portrait: 'enemy_ghost', nameEn: 'Frost Navnik', icon: '❄️', line: '«Снег заметает следы живых.»', lineEn: '“Snow buries the tracks of the living.”' },
-      { name: 'Инеевый Дружинник', portrait: 'boss_4', nameEn: 'Rime Druzhinnik', icon: '🛡️', line: '«Мы стережём перевал триста зим.»', lineEn: '“We have guarded this pass for three hundred winters.”' },
-      { name: 'Вьюжный Призрак', portrait: 'enemy_ghost', nameEn: 'Blizzard Wraith', icon: '🌬️', line: '«Холод проберётся до самого сердца!»', lineEn: '“The chill will reach your very heart!”' }
+      { name: 'Морозный Навник', portrait: 'enemy_16', nameEn: 'Frost Navnik', icon: '❄️', line: '«Снег заметает следы живых.»', lineEn: '“Snow buries the tracks of the living.”' },
+      { name: 'Инеевый Дружинник', portrait: 'enemy_17', nameEn: 'Rime Druzhinnik', icon: '🛡️', line: '«Мы стережём перевал триста зим.»', lineEn: '“We have guarded this pass for three hundred winters.”' },
+      { name: 'Вьюжный Призрак', portrait: 'enemy_18', nameEn: 'Blizzard Wraith', icon: '🌬️', line: '«Холод проберётся до самого сердца!»', lineEn: '“The chill will reach your very heart!”' }
     ],
     elite: [
-      { name: 'Студёный Витязь', portrait: 'boss_4', nameEn: 'Glacial Vityaz', icon: '⚔️', line: '«Мой клинок выкован из вечного льда!»', lineEn: '“My blade was forged from eternal ice!”' },
-      { name: 'Метельный Карачун', portrait: 'enemy_ghost', nameEn: 'Blizzard Karachun', icon: '🥶', line: '«В этой буре не выживет ни одна искра!»', lineEn: '“No spark survives this gale!”' }
+      { name: 'Студёный Витязь', portrait: 'enemy_19', nameEn: 'Glacial Vityaz', icon: '⚔️', line: '«Мой клинок выкован из вечного льда!»', lineEn: '“My blade was forged from eternal ice!”' },
+      { name: 'Метельный Карачун', portrait: 'enemy_20', nameEn: 'Blizzard Karachun', icon: '🥶', line: '«В этой буре не выживет ни одна искра!»', lineEn: '“No spark survives this gale!”' }
     ]
   },
   5: {
     normal: [
-      { name: 'Теневой Послушник', portrait: 'boss_caster', nameEn: 'Shadow Acolyte', icon: '🌑', line: '«Солнце мертво. Да здравствует Затмение!»', lineEn: '“The sun is dead. Hail the Eclipse!”' },
-      { name: 'Жрец Чёрного Солнца', portrait: 'boss_6', nameEn: 'Black Sun Priest', icon: '🔮', line: '«Твои руны исказятся в нашей тьме!»', lineEn: '“Your runes will warp within our dark!”' },
-      { name: 'Осколок Затмения', portrait: 'boss_9', nameEn: 'Eclipse Shard', icon: '✨', line: '«Гул древних проклятий оглушит тебя.»', lineEn: '“The hum of ancient curses shall deafen you.”' }
+      { name: 'Теневой Послушник', portrait: 'enemy_21', nameEn: 'Shadow Acolyte', icon: '🌑', line: '«Солнце мертво. Да здравствует Затмение!»', lineEn: '“The sun is dead. Hail the Eclipse!”' },
+      { name: 'Жрец Чёрного Солнца', portrait: 'enemy_22', nameEn: 'Black Sun Priest', icon: '🔮', line: '«Твои руны исказятся в нашей тьме!»', lineEn: '“Your runes will warp within our dark!”' },
+      { name: 'Осколок Затмения', portrait: 'enemy_23', nameEn: 'Eclipse Shard', icon: '✨', line: '«Гул древних проклятий оглушит тебя.»', lineEn: '“The hum of ancient curses shall deafen you.”' }
     ],
     elite: [
-      { name: 'Архиволхв Теней', portrait: 'boss_caster', nameEn: 'Arch-Volkhv of Shadows', icon: '🧙', line: '«Мы вскрыли печать — и не позволим её закрыть!»', lineEn: '“We broke the seal—none shall close it!”' },
-      { name: 'Незрячий Пророк Нави', portrait: 'boss_6', nameEn: 'Blind Prophet of Nav', icon: '👁️', line: '«Я вижу твой конец за три хода вперёд.»', lineEn: '“I foresee your end three turns ahead.”' }
+      { name: 'Архиволхв Теней', portrait: 'enemy_24', nameEn: 'Arch-Volkhv of Shadows', icon: '🧙', line: '«Мы вскрыли печать — и не позволим её закрыть!»', lineEn: '“We broke the seal—none shall close it!”' },
+      { name: 'Незрячий Пророк Нави', portrait: 'enemy_25', nameEn: 'Blind Prophet of Nav', icon: '👁️', line: '«Я вижу твой конец за три хода вперёд.»', lineEn: '“I foresee your end three turns ahead.”' }
     ]
   },
   6: {
     normal: [
-      { name: 'Шлаковый Бес', portrait: 'enemy_normal', nameEn: 'Slag Imp', icon: '👹', line: '«Жарко? Сейчас станет ещё жарче!»', lineEn: '“Hot? It is about to get much hotter!”' },
-      { name: 'Кузнец Подземной Нави', portrait: 'boss_8', nameEn: 'Underworld Smith', icon: '⚒️', line: '«Твои кости пойдут на новый молот!»', lineEn: '“Your bones will make a fine hammer!”' },
-      { name: 'Лавовый Истукан', portrait: 'enemy_golem', nameEn: 'Magma Idol', icon: '🌋', line: '«Камень и пламя не ведают усталости.»', lineEn: '“Stone and flame know no fatigue.”' }
+      { name: 'Шлаковый Бес', portrait: 'enemy_26', nameEn: 'Slag Imp', icon: '👹', line: '«Жарко? Сейчас станет ещё жарче!»', lineEn: '“Hot? It is about to get much hotter!”' },
+      { name: 'Кузнец Подземной Нави', portrait: 'enemy_27', nameEn: 'Underworld Smith', icon: '⚒️', line: '«Твои кости пойдут на новый молот!»', lineEn: '“Your bones will make a fine hammer!”' },
+      { name: 'Лавовый Истукан', portrait: 'enemy_28', nameEn: 'Magma Idol', icon: '🌋', line: '«Камень и пламя не ведают усталости.»', lineEn: '“Stone and flame know no fatigue.”' }
     ],
     elite: [
-      { name: 'Владыка Горнила', portrait: 'boss_6', nameEn: 'Furnace Overlord', icon: '🔥', line: '«В моём огне плавится даже булат!»', lineEn: '“Even Damascus steel melts in my forge!”' },
-      { name: 'Пепельный Исполин', portrait: 'enemy_golem', nameEn: 'Ashen Colossus', icon: '🗿', line: '«Земля трещит под моей поступью!»', lineEn: '“The earth cracks beneath my stride!”' }
+      { name: 'Владыка Горнила', portrait: 'enemy_29', nameEn: 'Furnace Overlord', icon: '🔥', line: '«В моём огне плавится даже булат!»', lineEn: '“Even Damascus steel melts in my forge!”' },
+      { name: 'Пепельный Исполин', portrait: 'enemy_30', nameEn: 'Ashen Colossus', icon: '🗿', line: '«Земля трещит под моей поступью!»', lineEn: '“The earth cracks beneath my stride!”' }
     ]
   },
   7: {
     normal: [
-      { name: 'Призрак Гридня', portrait: 'enemy_ghost', nameEn: 'Spectral Guardsman', icon: '👻', line: '«Стой! Кто идёт к воротам павшего града?»', lineEn: '“Halt! Who approaches the fallen gates?”' },
-      { name: 'Костяной Копейщик', portrait: 'boss_warrior', nameEn: 'Bone Spearman', icon: '🔱', line: '«Строй не дрогнул даже после смерти.»', lineEn: '“Our rank did not break even in death.”' },
-      { name: 'Плакальщица Стен', portrait: 'enemy_kikimora', nameEn: 'Wall Wailer', icon: '🕯️', line: '«Услышь плач сожжённой столицы...»', lineEn: '“Hear the lament of the burned capital...”' }
+      { name: 'Призрак Гридня', portrait: 'enemy_31', nameEn: 'Spectral Guardsman', icon: '👻', line: '«Стой! Кто идёт к воротам павшего града?»', lineEn: '“Halt! Who approaches the fallen gates?”' },
+      { name: 'Костяной Копейщик', portrait: 'enemy_32', nameEn: 'Bone Spearman', icon: '🔱', line: '«Строй не дрогнул даже после смерти.»', lineEn: '“Our rank did not break even in death.”' },
+      { name: 'Плакальщица Стен', portrait: 'enemy_33', nameEn: 'Wall Wailer', icon: '🕯️', line: '«Услышь плач сожжённой столицы...»', lineEn: '“Hear the lament of the burned capital...”' }
     ],
     elite: [
-      { name: 'Призрачный Тысяцкий', portrait: 'boss_7', nameEn: 'Spectral Chiliarch', icon: '👑', line: '«За мной стоит мёртвая дружина!»', lineEn: '“A dead host stands behind my banner!”' },
-      { name: 'Башенный Лич', portrait: 'boss_warrior', nameEn: 'Tower Lich', icon: '💀', line: '«Время превращает всё в прах. И тебя тоже.»', lineEn: '“Time turns all to dust. You as well.”' }
+      { name: 'Призрачный Тысяцкий', portrait: 'enemy_34', nameEn: 'Spectral Chiliarch', icon: '👑', line: '«За мной стоит мёртвая дружина!»', lineEn: '“A dead host stands behind my banner!”' },
+      { name: 'Башенный Лич', portrait: 'enemy_35', nameEn: 'Tower Lich', icon: '💀', line: '«Время превращает всё в прах. И тебя тоже.»', lineEn: '“Time turns all to dust. You as well.”' }
     ]
   },
   8: {
     normal: [
-      { name: 'Озёрная Мавка', portrait: 'enemy_kikimora', nameEn: 'Lake Mavka', icon: '🌊', line: '«Загляни в зеркало воды — там нет боли.»', lineEn: '“Gaze into the mirror water—there is no pain.”' },
-      { name: 'Синий Утопленник', portrait: 'enemy_ghost', nameEn: 'Pale Drowned', icon: '💧', line: '«Мы тянем вниз всех, кто носит железо.»', lineEn: '“We drag down all who wear iron.”' },
-      { name: 'Зеркальный Морок', portrait: 'enemy_ghost', nameEn: 'Mirror Phantom', icon: '🪞', line: '«Ты бьёшься с собственным отражением!»', lineEn: '“You strike at your own reflection!”' }
+      { name: 'Озёрная Мавка', portrait: 'enemy_36', nameEn: 'Lake Mavka', icon: '🌊', line: '«Загляни в зеркало воды — там нет боли.»', lineEn: '“Gaze into the mirror water—there is no pain.”' },
+      { name: 'Синий Утопленник', portrait: 'enemy_37', nameEn: 'Pale Drowned', icon: '💧', line: '«Мы тянем вниз всех, кто носит железо.»', lineEn: '“We drag down all who wear iron.”' },
+      { name: 'Зеркальный Морок', portrait: 'enemy_38', nameEn: 'Mirror Phantom', icon: '🪞', line: '«Ты бьёшься с собственным отражением!»', lineEn: '“You strike at your own reflection!”' }
     ],
     elite: [
-      { name: 'Хозяин Омута', portrait: 'boss_2', nameEn: 'Master of the Abyss', icon: '🔱', line: '«Озеро не отпускает своих гостей!»', lineEn: '“The lake never releases its guests!”' },
-      { name: 'Белый Паромщик', portrait: 'boss_7', nameEn: 'Pale Ferryman', icon: '⛵', line: '«Плата за переправу — твоя душа.»', lineEn: '“The toll for crossing is your soul.”' }
+      { name: 'Хозяин Омута', portrait: 'enemy_39', nameEn: 'Master of the Abyss', icon: '🔱', line: '«Озеро не отпускает своих гостей!»', lineEn: '“The lake never releases its guests!”' },
+      { name: 'Белый Паромщик', portrait: 'enemy_40', nameEn: 'Pale Ferryman', icon: '⛵', line: '«Плата за переправу — твоя душа.»', lineEn: '“The toll for crossing is your soul.”' }
     ]
   },
   9: {
     normal: [
-      { name: 'Обсидиановый Страж', portrait: 'boss_9', nameEn: 'Obsidian Sentinel', icon: '⬛', line: '«Граница Печати неприкосновенна.»', lineEn: '“The boundary of the Seal is inviolable.”' },
-      { name: 'Печателом', portrait: 'boss_8', nameEn: 'Sealbreaker', icon: '⛓️', line: '«Цепи пали! Бездну не удержать!»', lineEn: '“The chains fell! The void cannot be held!”' },
-      { name: 'Гонец Бездны', portrait: 'boss_7', nameEn: 'Void Herald', icon: '🌌', line: '«Владыка уже слышит твои шаги.»', lineEn: '“The Lord already hears your footsteps.”' }
+      { name: 'Обсидиановый Страж', portrait: 'enemy_41', nameEn: 'Obsidian Sentinel', icon: '⬛', line: '«Граница Печати неприкосновенна.»', lineEn: '“The boundary of the Seal is inviolable.”' },
+      { name: 'Печателом', portrait: 'enemy_42', nameEn: 'Sealbreaker', icon: '⛓️', line: '«Цепи пали! Бездну не удержать!»', lineEn: '“The chains fell! The void cannot be held!”' },
+      { name: 'Гонец Бездны', portrait: 'enemy_43', nameEn: 'Void Herald', icon: '🌌', line: '«Владыка уже слышит твои шаги.»', lineEn: '“The Lord already hears your footsteps.”' }
     ],
     elite: [
-      { name: 'Судья Врат', portrait: 'boss_9', nameEn: 'Gate Arbiter', icon: '⚖️', line: '«Взвесим твою доблесть на весах пепла!»', lineEn: '“Let us weigh your valor on scales of ash!”' },
-      { name: 'Первородный Голем', portrait: 'enemy_golem', nameEn: 'Primordial Golem', icon: '🪨', line: '«Я стоял здесь до рождения первых князей.»', lineEn: '“I stood here before the first princes were born.”' }
+      { name: 'Судья Врат', portrait: 'enemy_44', nameEn: 'Gate Arbiter', icon: '⚖️', line: '«Взвесим твою доблесть на весах пепла!»', lineEn: '“Let us weigh your valor on scales of ash!”' },
+      { name: 'Первородный Голем', portrait: 'enemy_45', nameEn: 'Primordial Golem', icon: '🪨', line: '«Я стоял здесь до рождения первых князей.»', lineEn: '“I stood here before the first princes were born.”' }
     ]
   },
   10: {
     normal: [
-      { name: 'Гвардеец Пепла', portrait: 'boss_8', nameEn: 'Ashen Royal Guard', icon: '🛡️', line: '«Ни шагу к обсидиановому трону!»', lineEn: '“Not one step closer to the obsidian throne!”' },
-      { name: 'Осколок Трона', portrait: 'enemy_golem', nameEn: 'Throne Shard', icon: '💎', line: '«Чёрное солнце питает каждую мою грань!»', lineEn: '“The black sun feeds my every facet!”' },
-      { name: 'Вестник Конца', portrait: 'boss_7', nameEn: 'Herald of the End', icon: '☄️', line: '«Твой поход оборвётся у самой вершины.»', lineEn: '“Your journey ends at the very summit.”' }
+      { name: 'Гвардеец Пепла', portrait: 'enemy_46', nameEn: 'Ashen Royal Guard', icon: '🛡️', line: '«Ни шагу к обсидиановому трону!»', lineEn: '“Not one step closer to the obsidian throne!”' },
+      { name: 'Осколок Трона', portrait: 'enemy_47', nameEn: 'Throne Shard', icon: '💎', line: '«Чёрное солнце питает каждую мою грань!»', lineEn: '“The black sun feeds my every facet!”' },
+      { name: 'Вестник Конца', portrait: 'enemy_48', nameEn: 'Herald of the End', icon: '☄️', line: '«Твой поход оборвётся у самой вершины.»', lineEn: '“Your journey ends at the very summit.”' }
     ],
     elite: [
-      { name: 'Десница Владыки', portrait: 'boss_8', nameEn: 'Right Hand of the Lord', icon: '⚔️', line: '«Я — последний меч перед Троном Пепла!»', lineEn: '“I am the final blade before the Throne of Cinders!”' },
-      { name: 'Архистратиг Нави', portrait: 'boss_9', nameEn: 'Arch-Strategos of Nav', icon: '🔥', line: '«Десять глав вели тебя к гибели!»', lineEn: '“Ten chapters have led you to ruin!”' }
+      { name: 'Десница Владыки', portrait: 'enemy_49', nameEn: 'Right Hand of the Lord', icon: '⚔️', line: '«Я — последний меч перед Троном Пепла!»', lineEn: '“I am the final blade before the Throne of Cinders!”' },
+      { name: 'Архистратиг Нави', portrait: 'enemy_50', nameEn: 'Arch-Strategos of Nav', icon: '🔥', line: '«Десять глав вели тебя к гибели!»', lineEn: '“Ten chapters have led you to ruin!”' }
     ]
   }
 };
